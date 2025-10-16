@@ -12,5 +12,8 @@
 
 ## Usage
 
-[Click here for usage](usage.md)
+[Click here for usage info](usage.md)
 
+## Detailed Docs
+
+[Click here for detailed docs info](detaileddocs.md)
